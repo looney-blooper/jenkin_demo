@@ -3,10 +3,9 @@ pipeline {
     agent any
 
     stages {
-
         stage('Checkout') {
             steps {
-                git 'YOUR_GITHUB_REPO_URL'
+                git 'https://github.com/looney-blooper/jenkin_demo.git'
             }
         }
 
